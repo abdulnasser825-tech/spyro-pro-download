@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحميل Spyro Pro</title>
+<meta name="description" content="حمّل تطبيق Spyro Pro لأجهزة أندرويد وأندرويد TV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #13101e;
+    --surface: #1d1930;
+    --line: #342e4f;
+    --text: #f3effc;
+    --muted: #aaa3c2;
+    --accent: #ffb547;
+    --accent-ink: #1a1203;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+    line-height: 1.7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  main { width: 100%; max-width: 440px; }
+  .icon {
+    width: 72px; height: 72px;
+    border-radius: 20px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    display: grid; place-items: center;
+    font-weight: 700; font-size: 34px;
+    margin-bottom: 24px;
+  }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 8px; font-weight: 700; }
+  .lead { color: var(--muted); margin: 0 0 28px; font-size: 17px; }
+  .btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%;
+    background: var(--accent); color: var(--accent-ink);
+    font: inherit; font-weight: 700; font-size: 18px;
+    padding: 16px 20px;
+    border-radius: 14px;
+    text-decoration: none;
+  }
+  .btn:hover { filter: brightness(1.06); }
+  .btn:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  .btn svg { width: 22px; height: 22px; flex: none; }
+  .meta { color: var(--muted); font-size: 14px; margin: 12px 0 0; text-align: center; }
+  .steps {
+    margin: 36px 0 0; padding: 20px 24px;
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 16px;
+  }
+  .steps h2 { font-size: 16px; margin: 0 0 8px; }
+  .steps ol { margin: 0; padding-inline-start: 20px; color: var(--muted); font-size: 15px; }
+  .steps li + li { margin-top: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="icon" aria-hidden="true">S</div>
+  <h1>Spyro Pro</h1>
+  <p class="lead">تطبيق لأجهزة أندرويد وأندرويد TV.</p>
+
+  <a class="btn" id="dl" href="https://github.com/abdulnasser825-tech/spyro-pro-download/releases/latest/download/SPYRO-PRO.apk" download>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+    تحميل التطبيق
+  </a>
+  <p class="meta">ملف APK · حوالي 23 ميجابايت</p>
+
+  <section class="steps">
+    <h2>طريقة التثبيت</h2>
+    <ol>
+      <li>حمّل الملف على جهازك.</li>
+      <li>افتحه، وإذا ظهرت رسالة منع، فعّل «السماح من هذا المصدر».</li>
+      <li>اضغط «تثبيت».</li>
+    </ol>
+  </section>
+</main>
+</body>
+</html>
